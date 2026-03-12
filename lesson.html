@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VOCA - Quantum Computing Fundamentals</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/lesson.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- Minimalist Top Navigation for Learning Mode -->
+    <nav class="learning-nav">
+        <a href="index.html" class="back-link"><i data-lucide="arrow-left"></i> Back to Dashboard</a>
+        <div class="logo">VOCA.</div>
+        <div class="nav-actions">
+            <button id="theme-toggle" class="btn-icon">
+                <i data-lucide="sun" class="sun-icon"></i>
+                <i data-lucide="moon" class="moon-icon"></i>
+            </button>
+            <div class="user-avatar-small"><i data-lucide="user"></i></div>
+        </div>
+    </nav>
+
+    <div class="learning-container">
+        <!-- Main Video Area -->
+        <main class="video-main">
+            <!-- Custom VOCA Branded Player -->
+            <div class="voca-player-wrapper">
+                
+                <!-- Secure YouTube Iframe Container -->
+                <!-- The JS API will load the YouTube video here, keeping it locked behind our custom UI -->
+                <div id="vocaYoutubePlayer" class="voca-video"></div>
+                <div class="voca-video-overlay"></div> <!-- Blocks any clicking on YT logos -->
+
+                <!-- Custom VOCA Watermark Logo -->
+                <div class="voca-watermark">VOCA.</div>
+
+                <!-- Custom Glassmorphism Controls -->
+                <div class="voca-controls">
+                    <div class="progress-bar-container" id="progressContainer">
+                        <div class="progress-bar-bg"></div>
+                        <div class="progress-bar-fill" id="progressBar"></div>
+                    </div>
+                    
+                    <div class="controls-row">
+                        <div class="controls-left">
+                            <button class="control-btn" id="playPauseBtn"><i data-lucide="play"></i></button>
+                            <button class="control-btn"><i data-lucide="skip-back"></i></button>
+                            <button class="control-btn"><i data-lucide="skip-forward"></i></button>
+                            <div class="time-display"><span id="currentTime">0:00</span> / <span id="duration">10:00</span></div>
+                        </div>
+                        <div class="controls-right">
+                            <button class="control-btn"><i data-lucide="volume-2"></i></button>
+                            <button class="control-btn"><i data-lucide="settings"></i></button>
+                            <button class="control-btn" id="fullscreenBtn"><i data-lucide="maximize"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Big Play Button Overlay -->
+                <button class="big-play-btn" id="bigPlayBtn"><i data-lucide="play"></i></button>
+
+            </div>
+
+            <!-- Content Below Video -->
+            <div class="lesson-details">
+                <h1 class="lesson-title">Lesson 1: Introduction to Qubits</h1>
+                <div class="instructor-row">
+                    <div class="instructor-avatar"><i data-lucide="user"></i></div>
+                    <div class="instructor-info">
+                        <strong>Dr. Alan Turing</strong>
+                        <span>Computer Science • 450k Students</span>
+                    </div>
+                    <button class="btn btn-secondary">Follow</button>
+                </div>
+
+                <!-- Tabs -->
+                <div class="lesson-tabs">
+                    <button class="tab-btn active" data-target="overview">Overview</button>
+                    <button class="tab-btn" data-target="resources">Resources & Past Papers</button>
+                    <button class="tab-btn" data-target="qna">VOCA AI Q&A</button>
+                </div>
+
+                <!-- Tab Contents -->
+                <div class="tab-content active" id="overview">
+                    
+                    <!-- AI Summary Box -->
+                    <div class="ai-summary-box">
+                        <div class="ai-summary-header">
+                            <i data-lucide="sparkles"></i> VOCA. AI Instant Summary
+                        </div>
+                        <p>In this masterclass, we explore the foundational mechanics of quantum superposition and entanglement. Watch as we dissect how qubits exist in multiple states simultaneously, exponentially increasing computational power compared to classical bits. This lecture leverages real-world quantum physics explanations derived directly from top universities.</p>
+                    </div>
+
+                    <h3>About this lesson</h3>
+                    <p>What is a qubit and how does it differ from a classical bit? In this masterclass, we dive deep into the mathematical foundations and physical realities of quantum computers.</p>
+                </div>
+
+                <div class="tab-content" id="resources">
+                    <h3>Downloadable Material</h3>
+                    <ul class="resource-list">
+                        <li>
+                            <div class="res-info">
+                                <i data-lucide="file-text"></i>
+                                <span>Qubit_Mathematics_Past_Paper_2025.pdf</span>
+                            </div>
+                            <button class="btn btn-primary small"><i data-lucide="download"></i> Download</button>
+                        </li>
+                        <li>
+                            <div class="res-info">
+                                <i data-lucide="help-circle"></i>
+                                <span>Lesson 1 Quiz (Interactive)</span>
+                            </div>
+                            <button class="btn btn-secondary small">Start Quiz</button>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="tab-content" id="qna">
+                    <h3>Ask VOCA. AI about this lesson</h3>
+                    <p>Switch to the powerful Deep Concept Search below to explore dynamic questions.</p>
+                </div>
+
+                <!-- In-Lesson Concept Search Engine -->
+                <div class="lesson-ai-search">
+                    <div class="ai-search-header">
+                        <h3><i data-lucide="brain-circuit"></i> Deep Concept AI Search</h3>
+                        <p>Didn't understand a term? Ask VOCA. to clarify anything mentioned in this masterclass instantly.</p>
+                    </div>
+                    <div class="ai-search-inner">
+                        <input type="text" id="lessonSearchInput" placeholder="E.g., What exactly is superposition?">
+                        <button class="btn btn-primary" id="lessonSearchBtn"><i data-lucide="search"></i> Ask AI</button>
+                    </div>
+                    <!-- Direct Result Box -->
+                    <div class="lesson-ai-result" id="lessonAiResult" style="display: none;">
+                        <div class="spinner-small" id="lessonAiLoading"></div>
+                        <div id="lessonAiContent" style="display: none;"></div>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+
+        <!-- Sidebar Curriculum -->
+        <aside class="curriculum-sidebar">
+            <div class="curriculum-header">
+                <h3>Course Content</h3>
+                <span>15% Complete</span>
+            </div>
+            
+            <div class="module-group">
+                <div class="module-title">Module 1: quantum basics</div>
+                <ul class="lesson-list">
+                    <li class="active">
+                        <i data-lucide="play-circle"></i>
+                        <div class="less-meta">
+                            <span class="l-title">1. Introduction to Qubits</span>
+                            <span class="l-time">25 min</span>
+                        </div>
+                    </li>
+                    <li>
+                        <i data-lucide="circle"></i>
+                        <div class="less-meta">
+                            <span class="l-title">2. Quantum Entanglement</span>
+                            <span class="l-time">40 min</span>
+                        </div>
+                    </li>
+                    <li>
+                        <i data-lucide="circle"></i>
+                        <div class="less-meta">
+                            <span class="l-title">3. Shor's Algorithm</span>
+                            <span class="l-time">35 min</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="module-group">
+                <div class="module-title">Module 2: Advanced Math</div>
+                <ul class="lesson-list">
+                    <li>
+                        <i data-lucide="lock"></i>
+                        <div class="less-meta">
+                            <span class="l-title">4. Linear Algebra Review</span>
+                            <span class="l-time">50 min</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+        </aside>
+    </div>
+
+    <script src="https://www.youtube.com/iframe_api"></script>
+    <script src="js/lesson.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

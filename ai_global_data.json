@@ -1,0 +1,109 @@
+{
+  "categories": [
+    {"name": "Computer Science", "description": "AI, Web3, Algorithms", "icon": "code-2"},
+    {"name": "Medicine & Health", "description": "Anatomy, Nursing, Surgery", "icon": "stethoscope"},
+    {"name": "Engineering & Tech", "description": "Robotics, Civil, Aerospace", "icon": "microscope"},
+    {"name": "Business & Finance", "description": "MBA, Economics, Startups", "icon": "briefcase"}
+  ],
+  "instructors": [
+    {"first_name": "Alan", "last_name": "Turing", "email": "alan@voca.edu", "bio": "Father of theoretical computer science."},
+    {"first_name": "Marie", "last_name": "Curie", "email": "marie@voca.edu", "bio": "Pioneer in radioactivity research."},
+    {"first_name": "Elon", "last_name": "Musk", "email": "elon@voca.edu", "bio": "Innovator in aerospace and automotive tech."},
+    {"first_name": "Warren", "last_name": "Buffett", "email": "warren@voca.edu", "bio": "Legendary investor and business magnate."}
+  ],
+  "subjects": [
+    {
+      "title": "Quantum Computing Fundamentals",
+      "short_description": "Understand the basics of qubits, superposition, and quantum algorithms.",
+      "detailed_description": "Dive deep into the mathematical foundations and physical realities of quantum computers. You will learn about quantum gates, entanglement, and how algorithms like Shor's and Grover's work.",
+      "instructor_email": "alan@voca.edu",
+      "category_name": "Computer Science",
+      "thumbnail_url": "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?q=80&w=2670&auto=format&fit=crop",
+      "price": 0.00,
+      "lessons": [
+        {
+          "title": "Introduction to Qubits",
+          "description": "What is a qubit and how does it differ from a classical bit?",
+          "video_url": "https://example.com/video1.mp4",
+          "duration_minutes": 25,
+          "resources": [
+            {"title": "Qubit Mathematics Past Paper", "file_name": "qubit_math_2025.pdf", "file_url": "https://voca.edu/files/qubit_math.pdf", "file_type": "pdf", "file_size_mb": 2.1},
+            {"title": "Lesson Quiz #1", "file_name": "quiz1_link.txt", "file_url": "https://voca.edu/quizzes/1", "file_type": "txt", "file_size_mb": 0.1}
+          ]
+        },
+        {
+          "title": "Quantum Entanglement",
+          "description": "Einstein's 'spooky action at a distance' explained programmatically.",
+          "video_url": "https://example.com/video2.mp4",
+          "duration_minutes": 40,
+          "resources": [
+            {"title": "Entanglement Research Paper", "file_name": "entanglement_research.pdf", "file_url": "https://voca.edu/files/research_entanglement.pdf", "file_type": "pdf", "file_size_mb": 5.4}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Advanced Anatomy & Physiology",
+      "short_description": "A comprehensive deep dive into the human body's complex systems.",
+      "detailed_description": "Designed for medical students, this course covers the cardiovascular, nervous, and respiratory systems through high-definition 3D models and clinical case studies.",
+      "instructor_email": "marie@voca.edu",
+      "category_name": "Medicine & Health",
+      "thumbnail_url": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?q=80&w=2670&auto=format&fit=crop",
+      "price": 49.99,
+      "lessons": [
+        {
+          "title": "The Cardiovascular System",
+          "description": "Understanding the heart, blood vessels, and circulation dynamics.",
+          "video_url": "https://example.com/cardio.mp4",
+          "duration_minutes": 55,
+          "resources": [
+            {"title": "Cardio Past Exam 2024", "file_name": "cardio_exam_2024.pdf", "file_url": "https://voca.edu/files/cardio.pdf", "file_type": "pdf", "file_size_mb": 3.8},
+            {"title": "3D Heart Model Interactive", "file_name": "heart_model.zip", "file_url": "https://voca.edu/files/heart.zip", "file_type": "zip", "file_size_mb": 45.0}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Aerospace Engineering 101",
+      "short_description": "Learn the mechanics of orbital flight and rocket propulsion.",
+      "detailed_description": "From orbital mechanics to fluid dynamics, discover what it takes to send humans to Mars and build reusable rockets.",
+      "instructor_email": "elon@voca.edu",
+      "category_name": "Engineering & Tech",
+      "thumbnail_url": "https://images.unsplash.com/photo-1517976487492-5750f3195933?q=80&w=2670&auto=format&fit=crop",
+      "price": 199.00,
+      "lessons": [
+        {
+          "title": "Orbital Mechanics",
+          "description": "Kepler's laws and calculating orbital velocity.",
+          "video_url": "https://example.com/orbit.mp4",
+          "duration_minutes": 60,
+          "resources": [
+            {"title": "Orbital Velocity Cheat Sheet", "file_name": "formulas.pdf", "file_url": "https://voca.edu/files/formulas.pdf", "file_type": "pdf", "file_size_mb": 1.1},
+            {"title": "Propulsion Simulation Software", "file_name": "sim_engine.zip", "file_url": "https://voca.edu/files/sim.zip", "file_type": "zip", "file_size_mb": 120.5}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Value Investing Masterclass",
+      "short_description": "Analyzing intrinsic value and long-term economic moats.",
+      "detailed_description": "Learn how to read financial statements, calculate discounted cash flows, and build a resilient stock portfolio immune to short-term market volatility.",
+      "instructor_email": "warren@voca.edu",
+      "category_name": "Business & Finance",
+      "thumbnail_url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?q=80&w=2670&auto=format&fit=crop",
+      "price": 0.00,
+      "lessons": [
+        {
+          "title": "Reading Balance Sheets",
+          "description": "Identifying assets, liabilities, and true equity.",
+          "video_url": "https://example.com/balance.mp4",
+          "duration_minutes": 45,
+          "resources": [
+            {"title": "Financial Models Excel Template", "file_name": "models.xlsx", "file_url": "https://voca.edu/files/models.xlsx", "file_type": "xlsx", "file_size_mb": 5.0},
+            {"title": "Case Study: Coca-Cola 1988", "file_name": "case_study_coke.pdf", "file_url": "https://voca.edu/files/coke.pdf", "file_type": "pdf", "file_size_mb": 2.2}
+          ]
+        }
+      ]
+    }
+  ]
+}

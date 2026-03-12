@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VOCA - AI Global Search</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/search.css">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">VOCA.</a>
+            <div class="nav-links">
+                <a href="index.html#platform">Platform</a>
+                <a href="index.html#subjects">Subjects</a>
+                <a href="#" class="active">AI Search</a>
+            </div>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="btn-icon" aria-label="Toggle Theme">
+                    <i data-lucide="sun" class="sun-icon"></i>
+                    <i data-lucide="moon" class="moon-icon"></i>
+                </button>
+                <a href="#" class="btn btn-primary">Dashboard</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Search Hero -->
+    <header class="search-hero">
+        <div class="search-container">
+            <h1 class="search-title">VOCA. AI Engine</h1>
+            <p class="search-subtitle">Search the global database. If it doesn't exist, our AI instantly synthesizes a world-class masterclass for you.</p>
+            
+            <div class="search-box-wrapper">
+                <i data-lucide="search" class="search-icon"></i>
+                <input type="text" id="searchInput" class="search-input" placeholder="E.g., What is Quantum Entanglement?" autocomplete="off">
+                <button id="searchBtn" class="btn btn-primary search-btn">Search</button>
+            </div>
+            
+            <div class="trending-searches">
+                <span>Trending:</span>
+                <span class="tag">String Theory</span>
+                <span class="tag">Neuroplasticity</span>
+                <span class="tag">Machine Learning</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Search Results Section -->
+    <main class="results-section">
+        <div class="results-container">
+            
+            <!-- Loading State -->
+            <div id="loadingState" class="loading-state" style="display: none;">
+                <div class="spinner"></div>
+                <h3>VOCA. AI is synthesizing knowledge...</h3>
+                <p>Generating real-world examples, global facts, and formatting markdown.</p>
+            </div>
+
+            <!-- Result Viewer -->
+            <div id="resultViewer" class="result-viewer" style="display: none;">
+                
+                <div class="result-header">
+                    <div class="result-badge generated-badge">
+                        <i data-lucide="sparkles"></i> AI Generated & Saved
+                    </div>
+                    <h2 id="resultTitle" class="result-title">Quantum Entanglement</h2>
+                    <p id="resultSubject" class="result-subject">Physics > Quantum Mechanics</p>
+                </div>
+
+                <div class="result-content" id="resultContent">
+                    <!-- Markdown content goes here -->
+                </div>
+
+                <div class="result-meta">
+                    <div class="meta-box">
+                        <h4>Global Facts</h4>
+                        <ul id="globalFacts">
+                            <!-- Facts injected here -->
+                        </ul>
+                    </div>
+                    <div class="meta-box">
+                        <h4>Keywords</h4>
+                        <div id="keywordsList" class="keywords-list">
+                            <!-- Keywords injected here -->
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="result-actions">
+                    <button class="btn btn-secondary"><i data-lucide="bookmark"></i> Save to Profile</button>
+                    <button class="btn btn-primary"><i data-lucide="share-2"></i> Share Lesson</button>
+                </div>
+
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Live Notification Popup Container -->
+    <div id="liveNotifications" class="live-notifications-container"></div>
+
+    <script src="js/main.js"></script>
+    <script src="js/search.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VOCA Admin - Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/admin.css">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="admin-body">
+
+    <!-- Admin Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <a href="index.html" class="logo">VOCA.</a>
+            <span class="badge admin-badge">Admin</span>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="#" class="active"><i data-lucide="layout-dashboard"></i> Dashboard</a>
+            <a href="#"><i data-lucide="users"></i> Users (570M+)</a>
+            <a href="#"><i data-lucide="book-open"></i> Masterclasses</a>
+            <a href="#"><i data-lucide="message-square"></i> Feedbacks</a>
+            <a href="#"><i data-lucide="settings"></i> Settings</a>
+        </nav>
+        <div class="sidebar-footer">
+            <button id="theme-toggle" class="btn-icon" aria-label="Toggle Theme">
+                <i data-lucide="sun" class="sun-icon"></i>
+                <i data-lucide="moon" class="moon-icon"></i>
+            </button>
+            <div class="admin-profile">
+                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=100&auto=format&fit=crop" alt="Admin">
+                <span>Super Admin</span>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <header class="topbar">
+            <h2>Data Management</h2>
+            <div class="topbar-actions">
+                <button class="btn btn-secondary"><i data-lucide="bell"></i></button>
+            </div>
+        </header>
+
+        <section class="dashboard-content">
+            
+            <!-- Cards Row -->
+            <div class="stats-row">
+                <div class="dashboard-card">
+                    <div class="card-icon"><i data-lucide="users"></i></div>
+                    <h3>Total Users</h3>
+                    <p class="stat">570,342,109</p>
+                    <span class="trend positive">+1.2M this week</span>
+                </div>
+                <div class="dashboard-card">
+                    <div class="card-icon"><i data-lucide="book-check"></i></div>
+                    <h3>Active Courses</h3>
+                    <p class="stat">15,043</p>
+                    <span class="trend positive">+45 this week</span>
+                </div>
+                <div class="dashboard-card">
+                    <div class="card-icon"><i data-lucide="database"></i></div>
+                    <h3>Server Load</h3>
+                    <p class="stat">24%</p>
+                    <span class="trend neutral">Optimal</span>
+                </div>
+            </div>
+
+            <!-- Import CSV Section -->
+            <div class="import-section">
+                <div class="import-header">
+                    <h2>Import Data</h2>
+                    <p>Upload your AI-generated CSV files to update the database via bulk actions.</p>
+                </div>
+                
+                <div class="upload-area" id="uploadArea">
+                    <input type="file" id="csvFileInput" accept=".csv" hidden multiple>
+                    <div class="upload-icon">
+                        <i data-lucide="file-up"></i>
+                    </div>
+                    <h3>Drag & Drop your CSV files here</h3>
+                    <p>or</p>
+                    <button class="btn btn-primary" onclick="document.getElementById('csvFileInput').click()">Browse Files</button>
+                    <p class="upload-hint">Supported formats: .csv (Unlimited uploads)</p>
+                </div>
+
+                <!-- Upload Progress Details (Hidden by default) -->
+                <div class="upload-progress" id="uploadProgress" style="display: none;">
+                    <div id="fileListContainer"></div>
+                    
+                    <div class="progress-bar-container mt-3">
+                        <div class="progress-bar" id="progressBar"></div>
+                    </div>
+                    <p id="uploadStatus" class="upload-status">Ready to import</p>
+                    <button id="importBtn" class="btn btn-primary w-100 mt-3">Start Import <i data-lucide="arrow-right"></i></button>
+                </div>
+
+            </div>
+
+            <!-- Admin Tools Grid: AI Moderation & Analytics -->
+            <div class="admin-grid">
+                
+                <!-- Review Pending AI Content -->
+                <div class="admin-panel">
+                    <div class="panel-header">
+                        <h2>Content Moderation Queue</h2>
+                        <span class="badge premium">3 Pending</span>
+                    </div>
+                    <p class="panel-subtitle">Review knowledge facts recently generated and saved by VOCA. AI before marking them as Official.</p>
+                    
+                    <div class="pending-list">
+                        
+                        <div class="pending-item">
+                            <div class="pending-info">
+                                <span class="content-tag">Quantum Physics</span>
+                                <h4>Quantum Entanglement</h4>
+                                <p class="excerpt">"Instead of thinking of isolated objects, understand that once particles interact..."</p>
+                                <span class="ai-source"><i data-lucide="sparkles"></i> Synthesized directly via User Search</span>
+                            </div>
+                            <div class="pending-actions">
+                                <button class="btn btn-secondary text-danger"><i data-lucide="x"></i> Reject</button>
+                                <button class="btn btn-primary"><i data-lucide="check"></i> Approve & Publish</button>
+                            </div>
+                        </div>
+
+                        <div class="pending-item">
+                            <div class="pending-info">
+                                <span class="content-tag">Biology</span>
+                                <h4>CRISPR Gene Editing</h4>
+                                <p class="excerpt">"The Cas9 protein acts as a pair of molecular scissors, capable of cutting DNA strands..."</p>
+                                <span class="ai-source"><i data-lucide="sparkles"></i> Synthesized directly via User Search</span>
+                            </div>
+                            <div class="pending-actions">
+                                <button class="btn btn-secondary text-danger"><i data-lucide="x"></i> Reject</button>
+                                <button class="btn btn-primary"><i data-lucide="check"></i> Approve & Publish</button>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Search Analytics -->
+                <div class="admin-panel analytics-panel">
+                    <div class="panel-header">
+                        <h2>Global Search Analytics</h2>
+                        <i data-lucide="bar-chart-2"></i>
+                    </div>
+                    <p class="panel-subtitle">Discover what topics students are desperately searching for across the world today.</p>
+
+                    <div class="analytics-list">
+                        <div class="analytic-row">
+                            <span class="rank">#1</span>
+                            <span class="topic-name">Machine Learning Architectures</span>
+                            <span class="search-volume">1,245,600 searches</span>
+                        </div>
+                        <div class="analytic-row">
+                            <span class="rank">#2</span>
+                            <span class="topic-name">Neuroplasticity & Focus</span>
+                            <span class="search-volume">950,200 searches</span>
+                        </div>
+                        <div class="analytic-row">
+                            <span class="rank">#3</span>
+                            <span class="topic-name">Value Investing 2026</span>
+                            <span class="search-volume">812,000 searches</span>
+                        </div>
+                        <div class="analytic-row">
+                            <span class="rank">#4</span>
+                            <span class="topic-name">String Theory Dynamics</span>
+                            <span class="search-volume">430,900 searches</span>
+                        </div>
+                        <div class="analytic-row">
+                            <span class="rank">#5</span>
+                            <span class="topic-name">Quantum Cryptography</span>
+                            <span class="search-volume">380,100 searches</span>
+                        </div>
+                    </div>
+                    
+                    <button class="btn btn-secondary w-100 mt-3">Generate Masterclasses via AI</button>
+                </div>
+
+            </div>
+
+        </section>
+    </main>
+
+    <script src="js/admin.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VOCA - Education Reinvented</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Fonts: Inter giving that modern Apple-like feel -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">VOCA.</a>
+            <div class="nav-links">
+                <a href="#platform">Platform</a>
+                <a href="#subjects">Subjects</a>
+                <a href="#vision">Our Vision</a>
+                <a href="#feedbacks">Stories</a>
+            </div>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="btn-icon" aria-label="Toggle Theme">
+                    <i data-lucide="sun" class="sun-icon"></i>
+                    <i data-lucide="moon" class="moon-icon"></i>
+                </button>
+                <a href="#" class="btn btn-secondary">Sign In</a>
+                <a href="#" class="btn btn-primary">Start Free</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <div class="user-avatars">
+                <div class="avatar-group">
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=100&auto=format&fit=crop" alt="User 1">
+                    <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=100&auto=format&fit=crop" alt="User 2">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=100&auto=format&fit=crop" alt="User 3">
+                    <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=100&auto=format&fit=crop" alt="User 4">
+                    <div class="avatar-more">+</div>
+                </div>
+                <span class="avatar-text"><b>570M+</b> active learners worldwide</span>
+            </div>
+            <h1 class="hero-title">Profound learning.<br><span class="gradient-text">Beautifully simple.</span></h1>
+            <p class="hero-subtitle">
+                We believe education shouldn't just be accessible; it should be breathtaking. 
+                VOCA strips away the complexity of traditional systems, offering a radically intuitive environment. 
+                It's not just a platform. It's the new standard for human potential.
+            </p>
+            
+            <!-- Open AI Search / VOCA Engine Integration -->
+            <div class="hero-ai-search">
+                <div class="ai-search-label"><i data-lucide="sparkles"></i> VOCA Open AI Search</div>
+                <div class="ai-search-box">
+                    <i data-lucide="search" class="search-icon"></i>
+                    <input type="text" id="vocaHomeSearch" placeholder="Ask VOCA AI anything... (e.g. Quantum Physics)" autocomplete="off">
+                    <button id="vocaSearchBtn" class="btn btn-primary">Search</button>
+                </div>
+            </div>
+
+            <div class="hero-cta" style="margin-top: 2rem;">
+                <a href="#" class="btn btn-secondary large">Enroll Now</a>
+                <a href="#platform" class="link-cta">Discover the platform <i data-lucide="chevron-right"></i></a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <img class="hero-image" src="https://images.unsplash.com/photo-1620121692029-d088224ddc74?q=80&w=2664&auto=format&fit=crop" alt="Premium abstract tech">
+        </div>
+    </header>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="stats-grid">
+            <div class="stat-card">
+                <h2 class="stat-number">570M+</h2>
+                <p class="stat-label">Active Global Users</p>
+                <p class="stat-desc">A growing community redefining intelligence together.</p>
+            </div>
+            <div class="stat-card">
+                <h2 class="stat-number">100M+</h2>
+                <p class="stat-label">Student Feedbacks</p>
+                <p class="stat-desc">Real stories. Real transformations. Real impact.</p>
+            </div>
+            <div class="stat-card">
+                <h2 class="stat-number">15K+</h2>
+                <p class="stat-label">Masterclasses</p>
+                <p class="stat-desc">Curated wisdom from the world's finest minds.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Global Subjects Section -->
+    <section id="subjects" class="subjects-section">
+        <div class="subjects-header">
+            <h2 class="section-title text-center">World-class knowledge.<br>In every discipline.</h2>
+            <p class="text-center section-subtitle">Explore 15,000+ masterclasses across all major fields of study from top instructors worldwide.</p>
+        </div>
+        <div class="subjects-grid">
+            
+            <!-- Injected Data Representation -->
+            <a href="lesson.html" class="subject-card highlighted">
+                <div class="subject-thumbnail">
+                    <img src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?q=80&w=600&auto=format&fit=crop" alt="Quantum Computing">
+                    <span class="subject-badge">Free</span>
+                </div>
+                <div class="subject-info">
+                    <div class="subject-icon"><i data-lucide="code-2"></i></div>
+                    <h3>Quantum Computing Fundamentals</h3>
+                    <p>Understand the basics of qubits, superposition, and quantum algorithms.</p>
+                    <div class="subject-meta">
+                        <span><i data-lucide="user"></i> Dr. Alan Turing</span>
+                        <span><i data-lucide="book-open"></i> 2 Lessons | 3 Resources</span>
+                    </div>
+                </div>
+            </a>
+
+            <a href="lesson.html" class="subject-card highlighted">
+                <div class="subject-thumbnail">
+                    <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?q=80&w=600&auto=format&fit=crop" alt="Anatomy">
+                    <span class="subject-badge premium">$49.99</span>
+                </div>
+                <div class="subject-info">
+                    <div class="subject-icon"><i data-lucide="stethoscope"></i></div>
+                    <h3>Advanced Anatomy & Physiology</h3>
+                    <p>A comprehensive deep dive into the human body's complex systems.</p>
+                    <div class="subject-meta">
+                        <span><i data-lucide="user"></i> Dr. Marie Curie</span>
+                        <span><i data-lucide="book-open"></i> 1 Lesson | 2 Resources</span>
+                    </div>
+                </div>
+            </a>
+
+            <a href="lesson.html" class="subject-card highlighted">
+                <div class="subject-thumbnail">
+                    <img src="https://images.unsplash.com/photo-1517976487492-5750f3195933?q=80&w=600&auto=format&fit=crop" alt="Aerospace">
+                    <span class="subject-badge premium">$199.00</span>
+                </div>
+                <div class="subject-info">
+                    <div class="subject-icon"><i data-lucide="microscope"></i></div>
+                    <h3>Aerospace Engineering 101</h3>
+                    <p>Learn the mechanics of orbital flight and rocket propulsion.</p>
+                    <div class="subject-meta">
+                        <span><i data-lucide="user"></i> Elon Musk</span>
+                        <span><i data-lucide="book-open"></i> 1 Lesson | 2 Resources</span>
+                    </div>
+                </div>
+            </a>
+
+            <a href="lesson.html" class="subject-card highlighted">
+                <div class="subject-thumbnail">
+                    <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?q=80&w=600&auto=format&fit=crop" alt="Value Investing">
+                    <span class="subject-badge">Free</span>
+                </div>
+                <div class="subject-info">
+                    <div class="subject-icon"><i data-lucide="briefcase"></i></div>
+                    <h3>Value Investing Masterclass</h3>
+                    <p>Analyzing intrinsic value and long-term economic moats.</p>
+                    <div class="subject-meta">
+                        <span><i data-lucide="user"></i> Warren Buffett</span>
+                        <span><i data-lucide="book-open"></i> 1 Lesson | 2 Resources</span>
+                    </div>
+                </div>
+            </a>
+
+        </div>
+        <div class="subjects-action text-center">
+            <a href="#" class="btn btn-secondary">Explore All Disciplines</a>
+        </div>
+    </section>
+
+    <!-- Vision Section -->
+    <section id="vision" class="vision-section">
+        <div class="vision-container">
+            <div class="vision-text">
+                <h2 class="section-title">Designed to inspire. <br>Built to empower.</h2>
+                <p class="section-description">
+                    Every pixel, every interaction, and every lesson on VOCA is meticulously crafted. 
+                    We completely re-thought the digital classroom to make it feel less like a tool, and more like an extension of your own mind. Fluid, seamless, and profoundly powerful.
+                </p>
+                <ul class="feature-list">
+                    <li><i data-lucide="check-circle-2"></i> Unprecedented 4K video lectures</li>
+                    <li><i data-lucide="check-circle-2"></i> Neural-adaptive learning paths</li>
+                    <li><i data-lucide="check-circle-2"></i> Real-time global study spaces</li>
+                </ul>
+            </div>
+            <div class="vision-image">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=2672&auto=format&fit=crop" alt="Premium workspace">
+            </div>
+        </div>
+    </section>
+
+    <!-- Premium Features Grid -->
+    <section class="bento-grid-section">
+        <div class="bento-header">
+            <h2 class="section-title text-center">Everything you need. <br>Nothing you don't.</h2>
+        </div>
+        <div class="bento-grid">
+            <div class="bento-item tall">
+                <div class="bento-content">
+                    <h3>Spatial Audio Lectures</h3>
+                    <p>Immerse yourself completely. Feel like you are sitting right in the front row of the world's best universities.</p>
+                </div>
+                <img src="https://images.unsplash.com/photo-1610484826967-09c5720778c7?q=80&w=1000&auto=format&fit=crop" alt="Headphones">
+            </div>
+            <div class="bento-item wide">
+                <div class="bento-content">
+                    <h3>Focus Mode. Reimagined.</h3>
+                    <p>Zero distractions. Pure flow state.</p>
+                </div>
+                <img class="wide-img" src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=2670&auto=format&fit=crop" alt="Coding/Learning">
+            </div>
+            <div class="bento-item">
+                <div class="bento-content">
+                    <h3>Global Mentorship</h3>
+                    <p>Connect instantly with mentors.</p>
+                </div>
+            </div>
+            <div class="bento-item">
+                <div class="bento-content">
+                    <h3>Always in Sync</h3>
+                    <p>Start on Mac, finish on iPad.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feedback/Testimonials -->
+    <section id="feedbacks" class="feedback-section">
+        <div class="feedback-header">
+            <h2 class="section-title text-center">100 Million Voices.<br>One unified consensus.</h2>
+        </div>
+        <div class="scrolling-feedbacks">
+            <div class="feedback-track text-track">
+                <div class="feedback-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"It entirely shifted my perspective on what online learning could be. It's just gorgeous."</p>
+                    <span class="author">- Elena R.</span>
+                </div>
+                <div class="feedback-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"I’ve never felt more engaged. The interface gets out of the way so you can just focus on learning."</p>
+                    <span class="author">- Marcus T.</span>
+                </div>
+                <div class="feedback-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"A masterpiece of educational software. It feels deeply personal."</p>
+                    <span class="author">- Sarah L.</span>
+                </div>
+                <div class="feedback-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"It entirely shifted my perspective on what online learning could be. It's just gorgeous."</p>
+                    <span class="author">- Elena R.</span>
+                </div>
+                <div class="feedback-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"I’ve never felt more engaged. The interface gets out of the way so you can just focus on learning."</p>
+                    <span class="author">- Marcus T.</span>
+                </div>
+                <div class="feedback-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"A masterpiece of educational software. It feels deeply personal."</p>
+                    <span class="author">- Sarah L.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="final-cta">
+        <div class="cta-content">
+            <h2>The future of your mind.<br>Starts here.</h2>
+            <p>Join the 570 million users already expanding their potential.</p>
+            <a href="#" class="btn btn-primary large">Create your free account</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>VOCA.</h3>
+                <p>Education, beautifully reinvented.</p>
+            </div>
+            <div class="footer-links">
+                <div class="link-column">
+                    <h4>Explore</h4>
+                    <a href="#">Courses</a>
+                    <a href="#">Degrees</a>
+                    <a href="#">Certificates</a>
+                </div>
+                <div class="link-column">
+                    <h4>Company</h4>
+                    <a href="#">About</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Press</a>
+                </div>
+                <div class="link-column">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 VOCA Education. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Live Notification Popup Container -->
+    <div id="liveNotifications" class="live-notifications-container"></div>
+
+    <script src="js/main.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
